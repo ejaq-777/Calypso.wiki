@@ -1,10 +1,10 @@
 # Use Case Diagram
-## Users
+### Users
 * Anonymous online content creators
 * Global journalists
 * Tourists
 
-## Goals
+### Goals
 * View meta data of image
 * View privacy warnings about image's meta data
 * Delete image meta data
