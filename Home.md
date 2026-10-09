@@ -1,3 +1,4 @@
+# Use Case Diagram
 ## Users
 * Anonymous online content creators
 * Global journalists
