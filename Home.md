@@ -11,6 +11,7 @@
 * Edit image meta data
 * Bulk edit image meta data
 
-(temporary brainstorm ideas: also need an image showing relationship between users and goals)
+<img width="1174" height="1309" alt="image" src="https://github.com/user-attachments/assets/978d52e2-5305-4645-be12-35ea74de542c" />
+
 
 
