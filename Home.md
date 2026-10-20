@@ -1,6 +1,6 @@
 # Use Case Diagram
 
-<img width="565" height="600" alt="image" src="https://github.com/user-attachments/assets/f4ddf66f-9e2a-4a8d-80ef-e1a429902726" />
+<img width="660" height="700" alt="image" src="https://github.com/user-attachments/assets/7672f274-e677-44e3-b0ea-2219272237b4" />
 
 ### Users
 * Anonymous online content creators
