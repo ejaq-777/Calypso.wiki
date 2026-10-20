@@ -5,6 +5,7 @@
 
 ### ExifTool
 [![ExifTool Tutorial](https://img.youtube.com/vi/6jt_Qia8E64/0.jpg)](https://www.youtube.com/watch?v=6jt_Qia8E64)
+(click to watch video)
 
 # After
 
