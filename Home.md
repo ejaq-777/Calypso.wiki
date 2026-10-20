@@ -12,7 +12,7 @@
 * View privacy warnings about image's meta data
 * Delete image meta data
 * Edit image meta data
-* Bulk edit image meta data
+* Bulk edit image meta data (presets)
 
 
 
