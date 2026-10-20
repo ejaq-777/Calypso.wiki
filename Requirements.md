@@ -14,6 +14,5 @@
 
 # After
 
-* Privacy Search
-* Privacy Warning
-⚠️
+* Privacy Safety Scan
+* Privacy Warning ⚠️
