@@ -14,3 +14,6 @@
 
 # After
 
+* Privacy Search
+* Privacy Warning
+⚠️
