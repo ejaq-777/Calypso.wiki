@@ -20,9 +20,7 @@ Batch Metadata Editor: The example shows options for modifying metadata such as 
 
 # After
 
-### Users will be able to
-
-With Metadata Privacy Manager, users will be able to:
+### With Metadata Privacy Manager, users will be able to:
 
 - Privacy Safety Scan: Upload a JPEG image and view its metadata, including location, timestamps, and device information when available.
 - Privacy Warning: See potentially sensitive information highlighted so they know what personal details might be exposed.
