@@ -20,7 +20,7 @@ Batch Metadata Editor: The example shows options for modifying metadata such as 
 
 # After
 
-### After
+### Users will be able to
 
 With Metadata Privacy Manager, users will be able to:
 
