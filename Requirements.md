@@ -24,9 +24,9 @@ Batch Metadata Editor: The example shows options for modifying metadata such as 
 
 With Metadata Privacy Manager, users will be able to:
 
-1. Privacy Safety Scan: Upload a JPEG image and view its metadata, including location, timestamps, and device information when available.
-2. Privacy Warning: See potentially sensitive information highlighted so they know what personal details might be exposed.
-3. Selective Metadata Removal: Choose which metadata fields they want to remove before sharing an image.
-4. Safe Export:Save a cleaned copy of the image without changing the original.
+- Privacy Safety Scan: Upload a JPEG image and view its metadata, including location, timestamps, and device information when available.
+- Privacy Warning: See potentially sensitive information highlighted so they know what personal details might be exposed.
+- Selective Metadata Removal: Choose which metadata fields they want to remove before sharing an image.
+- Safe Export: Save a cleaned copy of the image without changing the original.
 
 This will make it easier for users to check and manage their image metadata without needing to use multiple tools or understand complicated commands.
