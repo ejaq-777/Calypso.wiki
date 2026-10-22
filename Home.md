@@ -9,6 +9,7 @@
 
 ### Goals
 * View meta data of image
+Allows users to upload a JPEG image and view information stored in its metadata, such as location, timestamps, and device details.
 * View privacy warnings about image's meta data
 * Delete image meta data
 * Edit image meta data
