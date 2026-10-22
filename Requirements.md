@@ -28,11 +28,6 @@ Batch Metadata Editor: The example shows options for modifying metadata such as 
 - Safe Export: Save a cleaned copy of the image without changing the original.
 
 This will make it easier for users to check and manage their image metadata without needing to use multiple tools or understand complicated commands.
-## Feature 1: Proposed Acceptance and Verification Plan
-
-This section expands the inspection and privacy-warning requirements into observable checks. It is a planning proposal; implementation and test execution are not yet complete.
-
-### Scope and Dependencies
 
 
 
