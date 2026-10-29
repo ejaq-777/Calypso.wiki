@@ -17,3 +17,21 @@
 * Edit image metadata:
   * Allows users to change the values of supported metadata fields.* Bulk edit image meta data (presets):
   * Allows users to apply metadata changes to multiple images instead of editing each image individually. This is planned for a later release.
+
+# Feature List
+
+# Feature 1: JPEG Metadata Inspection (Current Feature)
+
+- Allows users to upload JPEG images, scan their metadata, and view information such as GPS location, timestamps, and device details. The system highlights potentially sensitive information and provides privacy warnings so users can make informed decisions before sharing their images.
+
+# Selective Metadata Removal (Planned Feature)
+
+- Allows users to select and remove sensitive metadata fields, such as GPS coordinates, timestamps, or device information, while preserving the original image.
+
+# Export Sanitized JPEG (Planned Feature)
+
+- Allows users to download a cleaned copy of their JPEG image after removing sensitive metadata, without modifying the original file.
+
+# Browser Privacy Check Integration (Future Feature)
+
+- A future enhancement that would integrate Calypso with a web browser, allowing users to check and manage image metadata before uploading images online.
