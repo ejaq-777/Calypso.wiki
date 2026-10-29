@@ -35,3 +35,29 @@
 ### Browser Privacy Check Integration (Future Feature)
 
 - A future enhancement that would integrate Calypso with a web browser, allowing users to check and manage image metadata before uploading images online.
+
+# Consolidated Storyboard – Feature 1: JPEG Metadata Inspection
+
+- User Goal: Allow users to examine the metadata attached to their JPEG images and identify potentially sensitive information before sharing photos online.
+
+### Before Using Calypso
+
+- Users may upload photographs or screenshots online without realizing that JPEG files can contain hidden metadata, such as GPS coordinates, timestamps, and device information. This information could unintentionally expose personal details.
+
+### After Using Calypso
+
+- Launch Application: The user opens Calypso to inspect an image before posting it online.
+
+- Upload Image: The user selects a JPEG image using the application's file upload interface.
+
+- Scan Image: The user clicks the "Scan" button, prompting Calypso to extract the image's metadata.
+
+- Display Metadata: Calypso displays the extracted metadata, including available location information, timestamps, and device details.
+
+- Privacy Warnings: If potentially sensitive metadata is detected, Calypso highlights the information and displays a warning explaining the potential privacy risk.
+
+- User Decision: The user reviews the scan results and decides whether to share the image or address the sensitive metadata before uploading it online.
+
+### Expected Outcome
+
+- Users can make informed decisions about sharing JPEG images by understanding what metadata their files contain.
