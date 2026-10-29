@@ -61,3 +61,28 @@
 # Consolidated Storyboard Diagram
 
 <img width="1448" height="1086" alt="JPEG Metadata Privacy Storyboard" src="https://github.com/user-attachments/assets/a3591412-c5cd-41d5-8e22-1e42591b3cec" />
+
+## System Architecture – Feature 1: JPEG Metadata Inspection
+
+The following diagram illustrates the proposed high-level architecture of Calypso's JPEG metadata inspection feature.
+
+```mermaid
+flowchart TD
+    A["User"] --> B["Calypso User Interface"]
+    B --> C["JPEG File Upload"]
+    C --> D["File Validation"]
+    D --> E["Metadata Extraction"]
+    E --> F["Sensitive Metadata Detection"]
+    F --> G["Metadata and Privacy Warning Display"]
+    G --> B
+```
+
+### Architecture Overview
+
+- **User Interface:** Allows users to upload JPEG images and review inspection results.
+- **File Validation:** Checks whether the selected file is a supported JPEG.
+- **Metadata Extraction:** Retrieves available metadata, such as timestamps, GPS coordinates, and device information.
+- **Sensitive Metadata Detection:** Identifies metadata fields that could expose personal information.
+- **Results Display:** Presents the extracted metadata and privacy warnings to the user.
+
+This conceptual architecture represents Feature 1. Metadata removal and sanitized image export are planned as separate features.
