@@ -57,3 +57,7 @@
 - Privacy Warnings: If potentially sensitive metadata is detected, Calypso highlights the information and displays a warning explaining the potential privacy risk.
 
 - User Decision: The user reviews the scan results and decides whether to share the image or address the sensitive metadata before uploading it online.
+
+# Consolidated Storyboard Diagram
+
+<img width="1448" height="1086" alt="JPEG Metadata Privacy Storyboard" src="https://github.com/user-attachments/assets/a3591412-c5cd-41d5-8e22-1e42591b3cec" />
