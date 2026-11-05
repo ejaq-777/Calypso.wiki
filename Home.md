@@ -104,3 +104,11 @@ The Calypso Sprint 1 MVP uses React, TypeScript, and Vite to demonstrate the app
 - src/App.css: Provides styling for the application's main interface components.
 
 - src/index.css: Defines global styling used throughout the application.
+
+## Development Challenges — Sprint 1
+
+During Sprint 1, our team encountered several challenges while developing the Calypso MVP.
+
+- **GitHub Collaboration:** Some team members were unfamiliar with Git commands and collaborative development. We learned to use GitHub Desktop, commits, and pull requests to organize changes and avoid overwriting teammates' work. Team members had varying levels of experience with React, TypeScript, and Vite. Learning how to organize components and connect the application's screens required additional time.
+
+- **Time Management and Coordination:** Coordinating everyone's schedules and dividing implementation responsibilities proved challenging. The team worked toward establishing clearer responsibilities and completing the interface for Sprint 1.
