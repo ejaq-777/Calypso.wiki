@@ -58,11 +58,11 @@
 
 - User Decision: The user reviews the scan results and decides whether to share the image or address the sensitive metadata before uploading it online.
 
-# Consolidated Storyboard Diagram
+## Consolidated Storyboard Diagram
 
 <img width="800" height="600" alt="JPEG Metadata Privacy Storyboard" src="https://github.com/user-attachments/assets/a3591412-c5cd-41d5-8e22-1e42591b3cec" />
 
-## System Architecture – Feature 1: JPEG Metadata Inspection
+# System Architecture – Feature 1: JPEG Metadata Inspection
 
 ```mermaid
 flowchart TD
@@ -87,7 +87,7 @@ flowchart TD
 
 - **Results Display:** Presents the extracted metadata and privacy warnings to the user.
 
-## Implementation Summary
+# Implementation Summary
 
 The Calypso Sprint 1 MVP uses React, TypeScript, and Vite to demonstrate the application's graphical user interface and navigation between screens.
 
