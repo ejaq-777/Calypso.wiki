@@ -86,3 +86,21 @@ flowchart TD
 - **Sensitive Metadata Detection:** Identifies metadata fields that could expose personal information.
 
 - **Results Display:** Presents the extracted metadata and privacy warnings to the user.
+
+### Implementation Summary
+
+The Calypso Sprint 1 MVP uses React, TypeScript, and Vite to demonstrate the application's graphical user interface and navigation between screens.
+
+- src/App.tsx: Implements the homepage, including the Calypso logo, JPEG upload interface design, and Scan Image button that navigates to the results screen.
+
+- src/Navigation.tsx: Implements the navigation/results page, displaying three sample JPEG files, color-coded metadata warning indicators, and buttons that open the detailed warnings page.
+
+- src/Warnings.tsx: Implements the detailed privacy warnings interface, displaying explanations of potential risks associated with location, timestamps, and device information.
+
+- src/Router.tsx: Manages navigation between the homepage, results/navigation page, and warnings page using React state.
+
+- src/main.tsx: Serves as the application's entry point and initializes the React interface.
+
+- src/App.css: Provides styling for the application's main interface components.
+
+- src/index.css: Defines global styling used throughout the application.
