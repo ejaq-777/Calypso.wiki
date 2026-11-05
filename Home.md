@@ -64,9 +64,9 @@
 
 ## Revised Consolidated Storyboard (Sprint 1)
 
-<img width="1480" height="3310" alt="Calypso_Sprint1_Revised_Storyboard" src="https://github.com/user-attachments/assets/c6f6ed4b-a476-48ea-9e29-0dd6dbd1f721" />
+<img width="838" height="1877" alt="Revised Consolidated Storyboard Layout" src="https://github.com/user-attachments/assets/787c180d-5781-40d3-936d-dd75adacbd92" />
 
-# System Architecture – Feature 1: JPEG Metadata Inspection
+# System Architecture (Feature 1: JPEG Metadata Inspection)
 
 ```mermaid
 flowchart TD
@@ -109,7 +109,7 @@ The Calypso Sprint 1 MVP uses React, TypeScript, and Vite to demonstrate the app
 
 - src/index.css: Defines global styling used throughout the application.
 
-## Development Challenges — Sprint 1
+## Development Challenges (Sprint 1)
 
 During Sprint 1, our team encountered several challenges while developing the Calypso MVP.
 
