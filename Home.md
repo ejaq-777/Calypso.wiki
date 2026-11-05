@@ -60,7 +60,7 @@
 
 # Consolidated Storyboard Diagram
 
-<img width="1448" height="1086" alt="JPEG Metadata Privacy Storyboard" src="https://github.com/user-attachments/assets/a3591412-c5cd-41d5-8e22-1e42591b3cec" />
+<img width="800" height="600" alt="JPEG Metadata Privacy Storyboard" src="https://github.com/user-attachments/assets/a3591412-c5cd-41d5-8e22-1e42591b3cec" />
 
 ## System Architecture – Feature 1: JPEG Metadata Inspection
 
