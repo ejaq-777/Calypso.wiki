@@ -64,7 +64,7 @@
 
 ## Revised Consolidated Storyboard (Sprint 1)
 
-<img width="838" height="1877" alt="Revised Consolidated Storyboard Layout" src="https://github.com/user-attachments/assets/787c180d-5781-40d3-936d-dd75adacbd92" />
+<img width="1480" height="3310" alt="Calypso_Sprint1_Revised_Storyboard" src="https://github.com/user-attachments/assets/81021dae-5a57-4202-805e-d26061cb2f07" />
 
 # System Architecture (Feature 1: JPEG Metadata Inspection)
 
