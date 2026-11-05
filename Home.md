@@ -20,15 +20,15 @@
 
 ## Feature List
 
-### Feature 1: JPEG Metadata Inspection (Current Feature)
+## Feature 1: JPEG Metadata Inspection (Current Feature)
 
 - Allows users to upload JPEG images, scan their metadata, and view information such as GPS location, timestamps, and device details. The system highlights potentially sensitive information and provides privacy warnings so users can make informed decisions before sharing their images.
 
-### Selective Metadata Removal (Planned Feature)
+## Selective Metadata Removal (Planned Feature)
 
 - Allows users to select and remove sensitive metadata fields, such as GPS coordinates, timestamps, or device information, while preserving the original image.
 
-### Export Sanitized JPEG (Planned Feature)
+## Export Sanitized JPEG (Planned Feature)
 
 - Allows users to download a cleaned copy of their JPEG image after removing sensitive metadata, without modifying the original file.
 
