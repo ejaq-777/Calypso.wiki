@@ -18,6 +18,16 @@
   * Allows users to change the values of supported metadata fields.* Bulk edit image meta data (presets):
   * Allows users to apply metadata changes to multiple images instead of editing each image individually. This is planned for a later release.
 
+## Revised Use Case Diagram Sprint 1
+
+- **Release 1 – Sprint 1:** Implemented the Home/Scan interface, navigation between screens, sample JPEG results display, and privacy warnings. Actual JPEG uploading and metadata extraction are not yet functional.
+
+- **Release 2 – Planned:** Editing and deleting image metadata remain future functionality.
+
+- **Release 3 – Planned:** Bulk metadata editing remains a future enhancement.
+
+**Related Feature:** [[Feature #1 – JPEG Metadata Inspection](https://github.com/ejaq-777/Calypso/issues/1)](https://github.com/ejaq-777/Calypso/issues/1)
+
 # Feature List
 
 ## Feature 1: JPEG Metadata Inspection (Current Feature)
