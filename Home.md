@@ -29,7 +29,7 @@
 
 - **Release 3 – Planned:** Bulk metadata editing remains a future enhancement.
 
-**Related Feature:** [[Feature #1 – JPEG Metadata Inspection](https://github.com/ejaq-777/Calypso/issues/1)](https://github.com/ejaq-777/Calypso/issues/1)
+**Related Feature:** [[Feature #1 – JPEG Metadata Inspection](https://github.com/ejaq-777/Calypso/issues/1)]
 
 # Feature List
 
