@@ -18,7 +18,7 @@
   * Allows users to change the values of supported metadata fields.* Bulk edit image meta data (presets):
   * Allows users to apply metadata changes to multiple images instead of editing each image individually. This is planned for a later release.
 
-## Feature List
+# Feature List
 
 ## Feature 1: JPEG Metadata Inspection (Current Feature)
 
