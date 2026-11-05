@@ -21,7 +21,7 @@
   * Allows users to apply metadata changes to multiple images instead of editing each image individually. This is planned for a later release.
 
 ## Revised Use Case Diagram Sprint 1
-<img width="1536" height="1024" alt="Calypso Release Use Case Diagram" src="https://github.com/user-attachments/assets/bb37ca7c-5808-4aa2-86e1-3e701100a6f0" />
+<img width="1050" height="700" alt="Calypso Release Use Case Diagram" src="https://github.com/user-attachments/assets/bb37ca7c-5808-4aa2-86e1-3e701100a6f0" />
 
 - **Release 1 (Sprint 1):** Implemented the Home/Scan interface, navigation between screens, sample JPEG results display, and privacy warnings. Actual JPEG uploading and metadata extraction are not yet functional.
 
