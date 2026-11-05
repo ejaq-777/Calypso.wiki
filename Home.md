@@ -32,7 +32,7 @@
 
 - Allows users to download a cleaned copy of their JPEG image after removing sensitive metadata, without modifying the original file.
 
-### Browser Privacy Check Integration (Future Feature)
+## Browser Privacy Check Integration (Future Feature)
 
 - A future enhancement that would integrate Calypso with a web browser, allowing users to check and manage image metadata before uploading images online.
 
@@ -40,11 +40,11 @@
 
 - User Goal: Allow users to examine the metadata attached to their JPEG images and identify potentially sensitive information before sharing photos online.
 
-### Before Using Calypso
+## Before Using Calypso
 
 - Users may upload photographs or screenshots online without realizing that JPEG files can contain hidden metadata, such as GPS coordinates, timestamps, and device information. This information could unintentionally expose personal details.
 
-### After Using Calypso
+## After Using Calypso
 
 - Launch Application: The user opens Calypso to inspect an image before posting it online.
 
