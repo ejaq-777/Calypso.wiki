@@ -75,7 +75,7 @@ flowchart TD
     G --> B
 ```
 
-### Architecture Overview
+## Architecture Overview
 
 - **User Interface:** Allows users to upload JPEG images and review inspection results.
 
@@ -87,7 +87,7 @@ flowchart TD
 
 - **Results Display:** Presents the extracted metadata and privacy warnings to the user.
 
-### Implementation Summary
+## Implementation Summary
 
 The Calypso Sprint 1 MVP uses React, TypeScript, and Vite to demonstrate the application's graphical user interface and navigation between screens.
 
