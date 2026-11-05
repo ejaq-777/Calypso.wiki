@@ -25,9 +25,9 @@
 
 - **Release 1 (Sprint 1):** Implemented the Home/Scan interface, navigation between screens, sample JPEG results display, and privacy warnings. Actual JPEG uploading and metadata extraction are not yet functional.
 
-- **Release 2 – Planned:** Editing and deleting image metadata remain future functionality.
+- **Release 2 (Planned):** Editing and deleting image metadata remain future functionality.
 
-- **Release 3 – Planned:** Bulk metadata editing remains a future enhancement.
+- **Release 3 (Planned):** Bulk metadata editing remains a future enhancement.
 
 **Related Feature:** [[Feature #1 – JPEG Metadata Inspection](https://github.com/ejaq-777/Calypso/issues/1)]
 
