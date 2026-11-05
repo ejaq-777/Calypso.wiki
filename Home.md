@@ -62,6 +62,10 @@
 
 <img width="800" height="600" alt="JPEG Metadata Privacy Storyboard" src="https://github.com/user-attachments/assets/a3591412-c5cd-41d5-8e22-1e42591b3cec" />
 
+## Revised Consolidated Storyboard (Sprint 1)
+
+<img width="1480" height="3310" alt="Calypso_Sprint1_Revised_Storyboard" src="https://github.com/user-attachments/assets/c6f6ed4b-a476-48ea-9e29-0dd6dbd1f721" />
+
 # System Architecture – Feature 1: JPEG Metadata Inspection
 
 ```mermaid
