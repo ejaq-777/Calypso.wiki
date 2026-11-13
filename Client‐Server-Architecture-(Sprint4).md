@@ -1,4 +1,5 @@
 # Change Log
+We initially intended for this application to be entirely used on a single client, but as per our instructors' requirements for this sprint, we had to change to a client-server architecture as we studied in the course.
 
 # Technology Used
 
