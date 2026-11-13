@@ -16,6 +16,7 @@ For this sprint, we decided to implement a Client <--> Server <--> Persistence a
 ### Conceptual Class Diagram (Static Design)
 <img width="900" height="612" alt="image" src="https://github.com/user-attachments/assets/b68ced75-4fff-41b7-96c9-1ab214873388" />
 
+The conceptual class diagram was directly derived from our project use case diagram and understanding of metadata tags. Actors identified in the system requirements (Journalist, Content Creator, and Tourist) serve as the primary external entities that initiate use cases like viewing metadata and privacy warnings. These actors interact with the core domain entities (ImageRecord, Metadata, and Location), which together captures the dynamic environment in which our program must serve.
 
 ### Detailed Class Diagram (Static Design)
 <img width="900" height="1622" alt="image" src="https://github.com/user-attachments/assets/a51d184b-7fa2-4f3e-92b7-4d9c84791944" />
