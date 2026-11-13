@@ -16,7 +16,7 @@ This project was incrementally developed with a lot of time and energy put into 
 
 ### Detailed Class Diagram (Static Design)
 <img width="793" height="678" alt="Screenshot 2026-11-13 082158" src="https://github.com/user-attachments/assets/772ba319-1153-4347-9edb-96c55cfe0e73" />
-<img width="596" height="756" alt="Screenshot 2026-11-13 082220" src="https://github.com/user-attachments/assets/6a113051-09ba-4d8e-b229-be8fdfef4d05" />
+          <img width="596" height="756" alt="Screenshot 2026-11-13 082220" src="https://github.com/user-attachments/assets/6a113051-09ba-4d8e-b229-be8fdfef4d05" />
 
 
 # Software Reuse
