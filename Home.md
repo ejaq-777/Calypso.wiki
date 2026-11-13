@@ -129,3 +129,9 @@ During Sprint 1, our team encountered several challenges while developing the Ca
 - **GitHub Collaboration:** Some team members were unfamiliar with Git commands and collaborative development. We learned to use GitHub Desktop, commits, and pull requests to organize changes and avoid overwriting teammates' work. Team members had varying levels of experience with React, TypeScript, and Vite. Learning how to organize components and connect the application's screens required additional time.
 
 - **Time Management and Coordination:** Coordinating everyone's schedules and dividing implementation responsibilities proved challenging. The team worked toward establishing clearer responsibilities and completing the interface for Sprint 1.
+
+## Sprint 2
+Yusuf:
+Implemented multiple file drag and drop
+Helped with file validation
+Diagrams on warning page and jpeg file upload
