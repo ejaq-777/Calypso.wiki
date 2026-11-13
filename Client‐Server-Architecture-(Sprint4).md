@@ -21,7 +21,7 @@ This project was incrementally developed with a lot of time and energy put into 
 <img width="900" height="505" alt="image" src="https://github.com/user-attachments/assets/a4205dbd-1580-4480-97da-b9f22c354ae1" />
 
 ### Sequence Diagram (Dynamic Design): Image List Display & Filtering 
-<img width="900" height="412" alt="image" src="https://github.com/user-attachments/assets/0ba58f89-72f8-4a99-9170-44429cc57fd1" />
+<img width="900" height="412" alt="image" src="https://github.com/user-attachments/assets/72fe2843-578d-4cbc-9e20-35d3cf8479a1" />
 
 
 # Software Reuse
