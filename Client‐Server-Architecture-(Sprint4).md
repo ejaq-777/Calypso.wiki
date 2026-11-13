@@ -15,7 +15,11 @@ This project was incrementally developed with a lot of time and energy put into 
 <img width="501" height="600" alt="image" src="https://github.com/user-attachments/assets/024bf23a-83fb-49d5-b2a1-6f00f12852fd" />
 
 ### Detailed Class Diagram (Static Design)
-<img width="500" height="900" alt="image" src="https://github.com/user-attachments/assets/a51d184b-7fa2-4f3e-92b7-4d9c84791944" />
+<img width="900" height="1622" alt="image" src="https://github.com/user-attachments/assets/a51d184b-7fa2-4f3e-92b7-4d9c84791944" />
+
+### Sequence Diagram (Dynamic Design): Image Upload & Processing
+<img width="900" height="1603" alt="image" src="https://github.com/user-attachments/assets/a4205dbd-1580-4480-97da-b9f22c354ae1" />
+
 
 # Software Reuse
 The code from the template React Typescript webpage was used as a base template for the home page. It was useful because we were all beginners and it laid the foundation for how we use HTML and JavaScript elements within Typescript to build the client and then refine up to the Client-Server architecture.
