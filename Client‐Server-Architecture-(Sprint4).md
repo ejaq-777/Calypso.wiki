@@ -26,9 +26,23 @@ The detailed class diagram provides a solution-level blueprint of Project Calyps
 ### Sequence Diagram (Dynamic Design): Image Upload & Processing
 <img width="900" height="505" alt="image" src="https://github.com/user-attachments/assets/a4205dbd-1580-4480-97da-b9f22c354ae1" />
 
+To capture the runtime behavior of Project Calypso, we mapped out two core interactive workflows using sequence diagrams. These diagrams demonstrate how user actions flow downward from the UI Layer through the Application/Server Layer and into the Persistence Layer. This first sequence depicts the lifecycle of a file when a user uploads an image to the system:
+
+1. Trigger: The user drops a JPEG file onto the client-side DropZone component.
+2. Application Processing: The Express server receives the payload via multer memory storage and writes a temporary buffer for exiftool-vendored to extract sensitive metadata tags (such as GPS coordinates, camera make, and model).
+3. Persistence & UI Sync: The server constructs an ImageModel document, saves it to MongoDB, and returns a success status. The frontend then invokes the useImageCount hook to fetch an updated file count in the database and dynamically refresh the UI counter.
+
 ### Sequence Diagram (Dynamic Design): Image List Display & Filtering 
 <img width="900" height="412" alt="image" src="https://github.com/user-attachments/assets/72fe2843-578d-4cbc-9e20-35d3cf8479a1" />
 
+This sequence details how the system handles archive navigation and data filtering within this client-server-database architecture:
+
+1. Trigger: The user clicks a pagination button ("Next 10" / "Previous 10") or toggles the "Display warnings only" checkbox inside the Navigation view.
+2. Query Construction: The component updates its internal skip or warningsOnly state, triggering an async request to the Express REST API.
+3. Database Query and Response: The server parses the query parameters and executes a lightweight Mongoose query for only a few images and their filtered metadata tags.
+4. Rendering: The filtered slice of records returns to the client-side component, updating the image grid and navigation page display range
+
+In conclusion, there was a good design attempt in this sprint 4 to compartmentalize and abstractly organize the logic within the program into a defined client <--> server <--> persistence architecture. Following the same pattern of compartmentalization, modular components like 'DropZone' handle file dropping/upload triggers, 'useImageCount' handles state fetching logic, and 'ImageModel' handles data persistence schemas. This abstraction and modularization improved codebase organization, readability, and reusability.
 
 # Software Reuse
-The code from the template React Typescript webpage was used as a base template for the home page. It was useful because we were all beginners and it laid the foundation for how we use HTML and JavaScript elements within Typescript to build the client and then refine up to the Client-Server architecture.
+The code from the template React Typescript webpage was used as a base template for the home page. It was useful because we were all beginners and it laid the foundation for how we use HTML and JavaScript elements within Typescript to build the client and then refine up to the Client-Server architecture. Additionally, all of the imported module dependencies drastically improved development workflow by providing commonly used functions like parsing server communications to allow development to proceed smoothly despite time pressures.
