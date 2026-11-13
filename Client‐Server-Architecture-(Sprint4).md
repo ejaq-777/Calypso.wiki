@@ -1,5 +1,5 @@
 # Change Log
-We initially intended for this application to be entirely used on a single client, but as per our instructors' requirements for this sprint, we had to change to a client-server architecture as we studied in the course. This complicated the task of implementing this application, but also improved its deployability to other systems by having a central server handle complex program logic while the front end can just run in a browser.
+We initially intended for this application to be entirely used on a single client, but as per our instructors' requirements for this sprint, we had to change to a client-server architecture as we studied in the course. This complicated the task of implementing this application, but also improved its deployability to other systems by having a central server handle complex program logic while the front end can just run in a browser. Other than that, our requirements, architecture, and design are faithful to their original intent to bring users a completed feature 1, but these are constantly evolving as we work on the project and discover more implementation roadblocks.
 
 # Technology Used
 For the client, we used React as the foundation for our application. To simulate the browser environment in which the application will be deployed, we used Vite.
