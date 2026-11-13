@@ -2,6 +2,9 @@
 We initially intended for this application to be entirely used on a single client, but as per our instructors' requirements for this sprint, we had to change to a client-server architecture as we studied in the course.
 
 # Technology Used
+For the client, we used React as the foundation for our application. To simulate the browser environment in which the application will be deployed, we used Vite.
+
+For the server, we used typescript to keep our types clean on the server-side application too. We integrated ExifTool into our application using the nodejs wrapper "exiftool-vendored". We could have chosen to integrate a system-wide ExifTool, but it required extra effort to re-implement the JSON readers and types integration already done in the wrapper, so it was more reasonable to use the wrapper instead. We then used Express and CORS as a way to more easily implement the server within our restricted time frame. Express allows for easier routing, JSON and data stream parsing, and easier server interaction with the client UI. CORS was used as a way to allow for local development of the client-server interactions through modern high-security browsers. 
 
 # Contributions and Design Decisions
 This project was incrementally developed with a lot of time and energy put into eliciting requirements from instructors (for design requirements), the internet (for general openly available alternatives and best practices), and our project members (for engineering practicality). 
