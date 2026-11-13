@@ -13,13 +13,15 @@ This project was incrementally developed with a lot of time and energy put into 
 
 For this sprint, we decided to implement a Client <--> Server <--> Persistence architecture to align with the design concepts discussed in the course. The Client layer consists of React UI components (App.tsx, Navigation.tsx, Dropzone.tsx, etc.) and functions (useImageCount.ts, Router.tsx). The Server layer implemented the core logic of the program through multer memory handling and exiftool metadata parsing. The Persistence layer was implemented via MongoDB schemas, mongoose models, and database query and storage.
 
-### Conceptual Class Diagram (Static Design)
+### Conceptual Class Diagram (Static Design: Problem Modeling)
 <img width="900" height="612" alt="image" src="https://github.com/user-attachments/assets/b68ced75-4fff-41b7-96c9-1ab214873388" />
 
 The conceptual class diagram was directly derived from our project use case diagram and understanding of metadata tags. Actors identified in the system requirements (Journalist, Content Creator, and Tourist) serve as the primary external entities that initiate use cases like viewing metadata and privacy warnings. These actors interact with the core domain entities (ImageRecord, Metadata, and Location), which together captures the dynamic environment in which our program must serve.
 
-### Detailed Class Diagram (Static Design)
+### Detailed Class Diagram (Static Design: Solution Modeling)
 <img width="900" height="1622" alt="image" src="https://github.com/user-attachments/assets/a51d184b-7fa2-4f3e-92b7-4d9c84791944" />
+
+The detailed class diagram provides a solution-level blueprint of Project Calypso, connecting our system design with the development-focused architecture built through vite + react (client) + express (server) + mongodb (database). It highlights the core ideas of the system using UML-based diagrams that showcase the properties and functionalities of each module within the program, specifically with regard to how they serve their architectural layer purpose: client, server, or persistence.
 
 ### Sequence Diagram (Dynamic Design): Image Upload & Processing
 <img width="900" height="505" alt="image" src="https://github.com/user-attachments/assets/a4205dbd-1580-4480-97da-b9f22c354ae1" />
