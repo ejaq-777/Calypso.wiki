@@ -20,6 +20,9 @@ This project was incrementally developed with a lot of time and energy put into 
 ### Sequence Diagram (Dynamic Design): Image Upload & Processing
 <img width="900" height="505" alt="image" src="https://github.com/user-attachments/assets/a4205dbd-1580-4480-97da-b9f22c354ae1" />
 
+### Sequence Diagram (Dynamic Design): Image List Display & Filtering 
+<img width="900" height="412" alt="image" src="https://github.com/user-attachments/assets/0ba58f89-72f8-4a99-9170-44429cc57fd1" />
+
 
 # Software Reuse
 The code from the template React Typescript webpage was used as a base template for the home page. It was useful because we were all beginners and it laid the foundation for how we use HTML and JavaScript elements within Typescript to build the client and then refine up to the Client-Server architecture.
