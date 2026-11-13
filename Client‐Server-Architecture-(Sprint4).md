@@ -14,7 +14,7 @@ This project was incrementally developed with a lot of time and energy put into 
 For this sprint, we decided to implement a Client <--> Server <--> Persistence architecture to align with the design concepts discussed in the course. The Client layer consists of React UI components (App.tsx, Navigation.tsx, Dropzone.tsx, etc.) and functions (useImageCount.ts, Router.tsx). The Server layer implemented the core logic of the program through multer memory handling and exiftool metadata parsing. The Persistence layer was implemented via MongoDB schemas, mongoose models, and database query and storage.
 
 ### Conceptual Class Diagram (Static Design)
-<img width="501" height="600" alt="image" src="https://github.com/user-attachments/assets/024bf23a-83fb-49d5-b2a1-6f00f12852fd" />
+<img width="900" height="612" alt="image" src="https://github.com/user-attachments/assets/b68ced75-4fff-41b7-96c9-1ab214873388" />
 
 
 ### Detailed Class Diagram (Static Design)
