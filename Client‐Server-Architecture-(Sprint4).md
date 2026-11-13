@@ -11,5 +11,7 @@ For the database, we went with the NoSQL MongoDB due to its relative ease to set
 # Contributions and Design Decisions
 This project was incrementally developed with a lot of time and energy put into eliciting requirements from instructors (for design requirements), the internet and peers (for general openly available alternatives and best practices), and our project members (for engineering practicality). 
 
+<img width="620" height="742" alt="image" src="https://github.com/user-attachments/assets/024bf23a-83fb-49d5-b2a1-6f00f12852fd" />
+
 # Software Reuse
 The code from the template React Typescript webpage was used as a base template for the home page. It was useful because we were all beginners and it laid the foundation for how we use HTML and JavaScript elements within Typescript to build the client and then refine up to the Client-Server architecture.
