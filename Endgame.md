@@ -11,9 +11,8 @@ Write down what you agreed with the GTA, including the feature (issue number) an
 changes needed to meet this sprint instructions. 
 [Metadata Field Selection Controls #24](https://github.com/ejaq-777/Calypso/issues/24) and [Feature #3 - Selective Metadata Removal #19](https://github.com/ejaq-777/Calypso/issues/19) were the two main features our GTA suggested to complete to meet this final sprint. We needed two because our completion of the last one was insufficient (although we did pass the check of not hard-coding any file data, dynamically pulling all data completely through client-server requests and responses). These features were agreed upon due to their high complexity in managing and modifying database data structures through the server, after receiving a request from the client. In retrospect, we had gone above and beyond what was necessary for this sprint, adding many more features and functionalities that managed the database and allowed the user a greater level of ease and control of their metadata through the client (searches, sorting, many filters, batch delete metadata, download).
 # Takeaways from UX design, software design and implementation 
-Provide details on how UX design refined your product. You must indicate and justify at 
-least three in screenshots of your product. 
-### Krug's Design Principles
+These are 3 big UX design principles that refined our product.
+### Krug's Navigation Conventions
 The application interface is organized in a way that is familiar to users through consistent usage of left-site id, left-local navigation and breadcrumbs, top-utilities and section headers, and content that is focused in the vertically scrolling center.
 <img width="846" height="600" alt="Screenshot 2026-12-03 140023" src="https://github.com/user-attachments/assets/48fa43cf-2420-447b-9781-ae22cef90105" />
 
