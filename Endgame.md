@@ -16,22 +16,22 @@ These are 3 big UX design principles that refined our product.
 The application interface is organized in a way that is familiar to users through consistent usage of left-site id, left-local navigation and breadcrumbs, top-utilities and section headers, and content that is focused in the vertically scrolling center.
 <img width="846" height="600" alt="Screenshot 2026-12-03 140023" src="https://github.com/user-attachments/assets/48fa43cf-2420-447b-9781-ae22cef90105" />
 
-### Clear visual hierarchy
+## Clear visual hierarchy
 Since the inclusion of a large number of utilities will eventually lead to cluttering, we designed a tabbed style subsection for the utilities that makes a reasonable compromise between usability and space.
 
-Before
+### Before
 * Low number of utilities.
 <img width="800" height="552" alt="Screenshot 2026-11-30 230919" src="https://github.com/user-attachments/assets/e96de55f-69b0-4456-832b-09aae14cad03" />
 
-After
+### After
 * High number of utilities.
 <img width="846" height="600" alt="Screenshot 2026-12-03 140023" src="https://github.com/user-attachments/assets/48fa43cf-2420-447b-9781-ae22cef90105" />
 
-### Immediate feedback
+## Immediate feedback
 User always receives an immediate client response to any action, even if they need to wait for the server to complete a demanding calculation request.
 <img width="938" height="227" alt="Screenshot 2026-12-03 135015" src="https://github.com/user-attachments/assets/e8690098-b629-44e5-a9c4-9b690c7dda89" />
 
 Additionally, provide two examples where your team identified a problem during design 
 rather than implementation. Include documentation screenshots. 
-### Modularity organized by code cohesion
-### Independent modules separated by low coupling
+## Modularity organized by code cohesion
+## Independent modules separated by low coupling
