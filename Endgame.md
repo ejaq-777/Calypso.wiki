@@ -1,7 +1,7 @@
 # Change log 
 We had initially thought that the simple Feature 1 would be enough for this short semester project, but we quickly realized via our TA that our requirements had been updated to include new features. Specifically, these features had to enable directly modifying the data structures within the database. To enable a seamless editing experience for the user, we had to add several additional functionalities that supported these more advanced features. Specifically, these were Features 3 & 4 as listed in our Projects page (we had already implemented Features 1 & 2).
 # Technology used 
-Using React, we added many more routes to the server that enabled us to extensively modify the database (which processes the data using ExifTool). We utilized the client-server software architecture for the backend and adhered to Krug's Navigation Conventions for the frontend.
+Using React, we added many more client routes to the server that enabled us to extensively modify the database (which processes the data using ExifTool). We utilized the client-server software architecture for the backend and adhered to Krug's Navigation Conventions for the frontend.
 
 For the server, we used typescript, ExifTool via the nodejs wrapper "exiftool-vendored", Express and CORS to implement the server simulation. Express allows for easier routing, JSON and data stream parsing, and easier server interaction with the client UI. CORS was used as a way to allow for local development of the client-server interactions through modern high-security browsers. 
 
