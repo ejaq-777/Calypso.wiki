@@ -14,6 +14,8 @@ changes needed to meet this sprint instructions.
 Provide details on how UX design refined your product. You must indicate and justify at 
 least three in screenshots of your product. 
 ### Krug's Design Principles
+<img width="846" height="600" alt="Screenshot 2026-12-03 140023" src="https://github.com/user-attachments/assets/48fa43cf-2420-447b-9781-ae22cef90105" />
+
 ### Clear visual hierarchy
 ### Immediate feedback
 Additionally, provide two examples where your team identified a problem during design 
