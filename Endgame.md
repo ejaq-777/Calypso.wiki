@@ -31,7 +31,8 @@ Since the inclusion of a large number of utilities will eventually lead to clutt
 User always receives an immediate client response to any action, even if they need to wait for the server to complete a demanding calculation request.
 <img width="938" height="227" alt="Screenshot 2026-12-03 135015" src="https://github.com/user-attachments/assets/e8690098-b629-44e5-a9c4-9b690c7dda89" />
 
-Additionally, provide two examples where your team identified a problem during design 
-rather than implementation. Include documentation screenshots. 
+***
+
+Our team identified several problems during design rather than implementation. Two for example are:
 ## Modularity organized by code cohesion
 ## Independent modules separated by low coupling
