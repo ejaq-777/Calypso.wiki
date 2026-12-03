@@ -1,7 +1,7 @@
 # Change log 
 We had initially thought that the simple Feature 1 would be enough for this short semester project, but we quickly realized via our TA that our requirements had been updated to include new features. Specifically, these features had to enable directly modifying the data structures within the database. To enable a seamless editing experience for the user, we had to add several additional functionalities that supported these more advanced features. Specifically, these were Features 3 & 4 as listed in our Projects page (we had already implemented Features 1 & 2).
 # Technology used 
-Briefly discuss the technologies that you have used (language, platform, patterns, etc.). 
+Using React, we added many more routes to the server that enabled us to extensively modify the database (which processes the data using ExifTool).
 # Contributions and Design Decisions 
 Describe how the work was distributed for development purposes and mention who 
 implemented each piece and based on which design documents and their source code. 
