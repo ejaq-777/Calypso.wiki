@@ -1,6 +1,5 @@
 # Change log 
-Document the changes if any to your requirements, architecture, and/or design. Briefly 
-discuss when those changes were identified and how your team accommodated those 
+We had initially thought that the simple Feature 1 would be enough for this short semester project, but we quickly realized via our TA that our requirements had been updated to include new features. Specifically, these features had to enable directly modifying the data structures within the database. To enable a seamless editing experience for the user, we had to add several additional functionalities that supported these more advanced features.
 changes. 
 # Technology used 
 Briefly discuss the technologies that you have used (language, platform, patterns, etc.). 
