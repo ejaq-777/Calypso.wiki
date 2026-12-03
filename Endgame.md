@@ -3,15 +3,9 @@ We had initially thought that the simple Feature 1 would be enough for this shor
 # Technology used 
 Using React, we added many more routes to the server that enabled us to extensively modify the database (which processes the data using ExifTool).
 # Contributions and Design Decisions 
-Describe how the work was distributed for development purposes and mention who 
-implemented each piece and based on which design documents and their source code. 
-If multiple people have worked on one piece, document the % of contribution of each 
-member with respect to that piece. 
+Unlike our previous sprint, this time we had more people adding a significant share of the features and contributing to the development and design of the final product. Timmy implemented the file search and sorting feature on the navigations page. Timmy also made additional refinements to the UI to increase visual cohesiveness. Evan implemented the download server logic and added buttons to each file on the navigations page. Adithya added the remove specific metadata server logic and selection boxes to the warnings page. Justin added the metadata custom tag filter and batch deleting (ALL/Custom marked) metadata logic/buttons. Justin also relayed the final project requirements to the team. Yusuf added the file download options to the warnings page and worked on the clear metadata for an individual file logic. Everyone contributed equally significantly to this part of the sprint. The server logic was more complicated than expected, so it took us a bit more time to get going but in the end, we managed to pull together a viable product.
 # Software Reuse 
-If you have reused code (methods, classes, components, etc.), provide details of the 
-elements that have been reused and include attributions to the original author(s) [if you 
-followed tutorials, stack overflow posts, etc., include links to those as well]. Also discuss if 
-reuse was beneficial (why/why not). 
+Other than the initial code reuse from the beginning of the assignment to get our react page started, 
 # Agreement minutes with the GTA 
 Write down what you agreed with the GTA, including the feature (issue number) and 
 changes needed to meet this sprint instructions. 
