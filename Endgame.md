@@ -18,6 +18,8 @@ least three in screenshots of your product.
 
 ### Clear visual hierarchy
 ### Immediate feedback
+<img width="938" height="227" alt="Screenshot 2026-12-03 135015" src="https://github.com/user-attachments/assets/e8690098-b629-44e5-a9c4-9b690c7dda89" />
+
 Additionally, provide two examples where your team identified a problem during design 
 rather than implementation. Include documentation screenshots. 
 ### Modularity organized by code cohesion
