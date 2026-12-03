@@ -24,7 +24,7 @@ Since the inclusion of a large number of utilities will eventually lead to clutt
 <img width="800" height="552" alt="Screenshot 2026-11-30 230919" src="https://github.com/user-attachments/assets/e96de55f-69b0-4456-832b-09aae14cad03" />
 
 ### After
-* High number of utilities.
+* High number of utilities. We utilized tabs and sub-menus that organized cohesive elements together to reduce cognitive load.
 <img width="846" height="600" alt="Screenshot 2026-12-03 140023" src="https://github.com/user-attachments/assets/48fa43cf-2420-447b-9781-ae22cef90105" />
 
 ## Immediate feedback
