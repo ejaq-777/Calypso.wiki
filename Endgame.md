@@ -36,6 +36,7 @@ User always receives an immediate client response to any action, even if they ne
 Our team identified several problems during design rather than implementation. Two for example are:
 ## Modularity organized by code cohesion
 Many functions are similar and we grouped these beforehand in order to lower the burden during coding implementation.
+* Broad-level navigation page utilities are further placed into sub-groups based on their level of selectivity and modification.
 <img width="900" height="685" alt="image" src="https://github.com/user-attachments/assets/78bf9f40-4831-40dd-a338-b7398e0b04f6" />
 
 ## Independent modules separated by low coupling
